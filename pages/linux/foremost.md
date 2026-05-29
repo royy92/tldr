@@ -7,9 +7,9 @@
 
 `foremost -i {{path/to/image.dd}}`
 
-- Recover only JPEG files, skipping the first 100 blocks:
+- Recover a specific file type, skipping the first N blocks:
 
-`foremost -s 100 -t {{jpg}} -i {{path/to/image.dd}}`
+`foremost -s {{100}} -t {{jpg}} -i {{path/to/image.dd}}`
 
 - Recover GIF and PDF files from a disk image:
 
